@@ -1,0 +1,14 @@
+C:\Users\jafj_\Desktop\Portfolio\C#\Fase1 Fundamenos\06PingPongGGIA\06PingPongGG_IA\bin\Debug\net9.0-windows\06PingPongGG_IA.exe
+C:\Users\jafj_\Desktop\Portfolio\C#\Fase1 Fundamenos\06PingPongGGIA\06PingPongGG_IA\bin\Debug\net9.0-windows\06PingPongGG_IA.deps.json
+C:\Users\jafj_\Desktop\Portfolio\C#\Fase1 Fundamenos\06PingPongGGIA\06PingPongGG_IA\bin\Debug\net9.0-windows\06PingPongGG_IA.runtimeconfig.json
+C:\Users\jafj_\Desktop\Portfolio\C#\Fase1 Fundamenos\06PingPongGGIA\06PingPongGG_IA\bin\Debug\net9.0-windows\06PingPongGG_IA.dll
+C:\Users\jafj_\Desktop\Portfolio\C#\Fase1 Fundamenos\06PingPongGGIA\06PingPongGG_IA\bin\Debug\net9.0-windows\06PingPongGG_IA.pdb
+C:\Users\jafj_\Desktop\Portfolio\C#\Fase1 Fundamenos\06PingPongGGIA\06PingPongGG_IA\obj\Debug\net9.0-windows\06PingPongGG_IA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jafj_\Desktop\Portfolio\C#\Fase1 Fundamenos\06PingPongGGIA\06PingPongGG_IA\obj\Debug\net9.0-windows\06PingPongGG_IA.AssemblyInfoInputs.cache
+C:\Users\jafj_\Desktop\Portfolio\C#\Fase1 Fundamenos\06PingPongGGIA\06PingPongGG_IA\obj\Debug\net9.0-windows\06PingPongGG_IA.AssemblyInfo.cs
+C:\Users\jafj_\Desktop\Portfolio\C#\Fase1 Fundamenos\06PingPongGGIA\06PingPongGG_IA\obj\Debug\net9.0-windows\06PingPongGG_IA.csproj.CoreCompileInputs.cache
+C:\Users\jafj_\Desktop\Portfolio\C#\Fase1 Fundamenos\06PingPongGGIA\06PingPongGG_IA\obj\Debug\net9.0-windows\06PingPongGG_IA.dll
+C:\Users\jafj_\Desktop\Portfolio\C#\Fase1 Fundamenos\06PingPongGGIA\06PingPongGG_IA\obj\Debug\net9.0-windows\refint\06PingPongGG_IA.dll
+C:\Users\jafj_\Desktop\Portfolio\C#\Fase1 Fundamenos\06PingPongGGIA\06PingPongGG_IA\obj\Debug\net9.0-windows\06PingPongGG_IA.pdb
+C:\Users\jafj_\Desktop\Portfolio\C#\Fase1 Fundamenos\06PingPongGGIA\06PingPongGG_IA\obj\Debug\net9.0-windows\06PingPongGG_IA.genruntimeconfig.cache
+C:\Users\jafj_\Desktop\Portfolio\C#\Fase1 Fundamenos\06PingPongGGIA\06PingPongGG_IA\obj\Debug\net9.0-windows\ref\06PingPongGG_IA.dll
